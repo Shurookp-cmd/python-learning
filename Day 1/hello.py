@@ -1,0 +1,6 @@
+name = input("Enter your name:")
+age = int(input("Enter your age:"))
+favrt = input("What is you favorite food?")
+print("Hello",name,"How are you?")
+print("you are",age)
+print("you love",favrt)

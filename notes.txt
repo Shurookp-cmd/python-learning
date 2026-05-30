@@ -1,0 +1,6 @@
+Hello python
+New Notei completed my day 8 in python
+today's lesson was about file handling
+& "C:/Program Files/Python314/python.exe" "c:/Users/SHUROOK P/python/Day 8/todosaver.py"
+sketching
+done day 8
